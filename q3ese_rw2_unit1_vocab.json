@@ -11,7 +11,7 @@
   "sentences": [
     {
       "speaker": "",
-      "keyWord": "clear",
+      "keyWord": "",
       "definition": "Easy to understand, hear, see, or read.",
       "english": "Please give me a ___ answer so I know what to do. <br> heavy. <br> clear. <br> noisy. <br> empty.",
       "arabic": "واضح",
@@ -24,7 +24,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "connect",
+      "keyWord": "",
       "definition": "To join two or more things together.",
       "english": "Can you ___ my phone to the office Wi-Fi? <br> paint. <br> climb. <br> connect. <br> hide.",
       "arabic": "يربط / يتصل",
@@ -37,7 +37,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "contribute",
+      "keyWord": "",
       "definition": "To give money, time, or ideas to help something succeed.",
       "english": "Every member of the team should ___ ideas to the project. <br> drop. <br> wash. <br> fold. <br> contribute.",
       "arabic": "يساهم / يشارك",
@@ -50,7 +50,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "express",
+      "keyWord": "",
       "definition": "To show or tell your feelings, thoughts, or ideas.",
       "english": "It is important to ___ your opinion politely in a meeting. <br> express. <br> bite. <br> carry. <br> swim.",
       "arabic": "يعبّر عن",
@@ -76,7 +76,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "influence",
+      "keyWord": "",
       "definition": "To have an effect on the way someone thinks, feels, or behaves.",
       "english": "Good teachers can ___ students for the rest of their lives. <br> cook. <br> sleep. <br> influence. <br> drive.",
       "arabic": "يؤثر في",
@@ -102,7 +102,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "purchase",
+      "keyWord": "",
       "definition": "Something that you buy.",
       "english": "Keep your receipt in case you want to return the ___. <br> purchase. <br> garden. <br> blanket. <br> shadow.",
       "arabic": "مشتريات / عملية شراء",
@@ -115,7 +115,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "recommend",
+      "keyWord": "",
       "definition": "To tell someone that something is good and worth trying.",
       "english": "Can you ___ a good restaurant near the station? <br> forget. <br> recommend. <br> wait. <br> fall.",
       "arabic": "يوصي بـ / ينصح بـ",
@@ -128,7 +128,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "researcher",
+      "keyWord": "",
       "definition": "A person who studies a subject carefully to discover new facts.",
       "english": "The ___ spent two years collecting data for the report. <br> waiter. <br> singer. <br> researcher. <br> guard.",
       "arabic": "باحث",
@@ -141,7 +141,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "review",
+      "keyWord": "",
       "definition": "A report or opinion in a newspaper, magazine, or website about a book, film, or product.",
       "english": "I read a positive ___ of that new phone before buying it. <br> pillow. <br> mirror. <br> spoon. <br> review.",
       "arabic": "مراجعة / تقييم",
@@ -154,7 +154,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "social",
+      "keyWord": "",
       "definition": "Connected with people in society or spending time with others.",
       "english": "Joining a sports club is a great way to have a ___ life. <br> social. <br> broken. <br> narrow. <br> thirsty.",
       "arabic": "اجتماعي",
@@ -167,7 +167,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "spread",
+      "keyWord": "",
       "definition": "To reach or affect more people or a larger area.",
       "english": "News about the sale began to ___ quickly across the city. <br> jump. <br> spread. <br> sing. <br> lock.",
       "arabic": "ينتشر / ينشر",
@@ -193,7 +193,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "trend",
+      "keyWord": "",
       "definition": "A general direction in which a situation or fashion is changing.",
       "english": "There is a growing ___ toward working from home. <br> forest. <br> bottle. <br> stone. <br> trend.",
       "arabic": "اتجاه / صيحة",
@@ -206,7 +206,7 @@
     },
     {
       "speaker": "",
-      "keyWord": "recommendation",
+      "keyWord": "",
       "definition": "A suggestion that something is good or should be done.",
       "english": "We followed our friend's ___ and booked the hotel early. <br> recommendation. <br> ticket. <br> window. <br> jacket.",
       "arabic": "توصية / اقتراح",
